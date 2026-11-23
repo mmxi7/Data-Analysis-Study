@@ -6,7 +6,6 @@ __pycache__/
 *.pyc
 games_march2025_full.csv
 게임 데이터.ipynb
-helpers/fonts/
 \[1차\] 시각화 프로젝트/
 *.pgw
 *.qgd
@@ -18,3 +17,4 @@ helpers/fonts/
 *.prj
 *.cpg
 *.qix
+helpers/
