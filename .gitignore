@@ -18,3 +18,4 @@ games_march2025_full.csv
 *.cpg
 *.qix
 helpers/
+*.xlsx
